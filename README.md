@@ -1,8 +1,8 @@
 # 邀请码聚合网站 · 小豆 / Muse / Cue / Claude 邀请码免费领 + 每日共享 Apple ID
 
-![更新日期](https://img.shields.io/badge/更新-2026-12-02-fbbf24) ![可领邀请码](https://img.shields.io/badge/今日可领邀请码-0%20%E4%B8%AA-f59e0b) ![共享 Apple ID](https://img.shields.io/badge/共享 Apple ID-10%20个-00e676) ![稳定运行](https://img.shields.io/badge/%E5%B7%B2%E7%A8%B3%E5%AE%9A%E8%BF%90%E8%A1%8C-7%20%E5%A4%A9-fbbf24) [![主站](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%A2%86%E7%A0%81-xiaodou--pool.workers.dev-ff5a1f)](https://xiaodou-pool.malehaamshf.workers.dev)
+![更新日期](https://img.shields.io/badge/更新-2026-12-03-fbbf24) ![可领邀请码](https://img.shields.io/badge/今日可领邀请码-78%20%E4%B8%AA-f59e0b) ![共享 Apple ID](https://img.shields.io/badge/共享 Apple ID-10%20个-00e676) ![稳定运行](https://img.shields.io/badge/%E5%B7%B2%E7%A8%B3%E5%AE%9A%E8%BF%90%E8%A1%8C-8%20%E5%A4%A9-fbbf24) [![主站](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%A2%86%E7%A0%81-xiaodou--pool.workers.dev-ff5a1f)](https://xiaodou-pool.malehaamshf.workers.dev)
 
-> 🎟️ **2026-12-02 更新 · 今日可领邀请码 0 个 · 共享 Apple ID 10 个 · 已稳定运行 7 天**
+> 🎟️ **2026-12-03 更新 · 今日可领邀请码 78 个 · 共享 Apple ID 10 个 · 已稳定运行 8 天**
 > 社区自动抓取 + 网友分享，免费领一个码，用完再传给下一位。非官方社区工具，与字节跳动无关。
 > 👉 **[在线领码 / 复制 Apple ID](https://xiaodou-pool.malehaamshf.workers.dev)** —— 打开页面即可领码、复制账号密码。
 
@@ -19,10 +19,10 @@
 
 | 产品 | 可领 | 说明 | 领码 |
 | ---- | ---- | ---- | ---- |
-| 小豆 | —— | 豆包 AI 个人助理，等候名单兑换 | [领一个](https://xiaodou-pool.malehaamshf.workers.dev/#claim) |
-| Muse | —— | Muse 邀请码，双方各得 10 亿 Token | [领一个](https://xiaodou-pool.malehaamshf.workers.dev/#muse) |
-| Cue | —— | Manus 旗下个人 Agent 应用，抢先体验 | [领一个](https://xiaodou-pool.malehaamshf.workers.dev/#cue) |
-| Claude | —— | 访客通行证，7 天 Claude Pro 试用 | [领一个](https://xiaodou-pool.malehaamshf.workers.dev/#claude) |
+| 小豆 | **0** | 豆包 AI 个人助理，等候名单兑换 | [领一个](https://xiaodou-pool.malehaamshf.workers.dev/#claim) |
+| Muse | **78** | Muse 邀请码，双方各得 10 亿 Token | [领一个](https://xiaodou-pool.malehaamshf.workers.dev/#muse) |
+| Cue | **0** | Manus 旗下个人 Agent 应用，抢先体验 | [领一个](https://xiaodou-pool.malehaamshf.workers.dev/#cue) |
+| Claude | **0** | 访客通行证，7 天 Claude Pro 试用 | [领一个](https://xiaodou-pool.malehaamshf.workers.dev/#claude) |
 
 领到码之后点「✓ 能用」或「↻ 用不了」反馈一次，失效的码会自动下架；你自己的码也可以在主站分享出来，留给下一位。
 
